@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Electric Dreams",
+    "genre": "Synthwave",
+    "artist": "Neon Vibes",
+    "year": 2022,
+    "image": "https://via.placeholder.com/300x180?text=Electric+Dreams",
+    "description": "A retro-futuristic journey with pulsing synths and dreamy vibes."
+  },
+  {
+    "id": 2,
+    "title": "Ocean Whispers",
+    "genre": "Lo-fi Chill",
+    "artist": "Waveform",
+    "year": 2021,
+    "image": "https://via.placeholder.com/300x180?text=Ocean+Whispers",
+    "description": "Relaxing beats inspired by the sounds of the sea and gentle winds."
+  },
+  {
+    "id": 3,
+    "title": "Rock Solid",
+    "genre": "Rock",
+    "artist": "The Rebels",
+    "year": 2019,
+    "image": "https://via.placeholder.com/300x180?text=Rock+Solid",
+    "description": "High-energy rock anthems with heavy guitars and raw vocals."
+  },
+  {
+    "id": 4,
+    "title": "Urban Pulse",
+    "genre": "Hip Hop",
+    "artist": "Beat Crew",
+    "year": 2023,
+    "image": "https://via.placeholder.com/300x180?text=Urban+Pulse",
+    "description": "A rhythmic mix of rap, beats, and street-smart lyrics."
+  },
+  {
+    "id": 5,
+    "title": "Starlight Sonata",
+    "genre": "Classical",
+    "artist": "Luna Ensemble",
+    "year": 2020,
+    "image": "https://via.placeholder.com/300x180?text=Starlight+Sonata",
+    "description": "A soothing blend of classical piano and orchestral strings."
+  },
+  {
+    "id": 6,
+    "title": "Desert Mirage",
+    "genre": "World Music",
+    "artist": "Nomadic Beats",
+    "year": 2022,
+    "image": "https://via.placeholder.com/300x180?text=Desert+Mirage",
+    "description": "A fusion of Middle Eastern rhythms and electronic production."
+  },
+  {
+    "id": 7,
+    "title": "Midnight Cruise",
+    "genre": "Jazz",
+    "artist": "Smooth Avenue",
+    "year": 2018,
+    "image": "https://via.placeholder.com/300x180?text=Midnight+Cruise",
+    "description": "Cool jazz tones perfect for late-night relaxation."
+  },
+  {
+    "id": 8,
+    "title": "Galactic Bounce",
+    "genre": "EDM",
+    "artist": "DJ Cosmos",
+    "year": 2024,
+    "image": "https://via.placeholder.com/300x180?text=Galactic+Bounce",
+    "description": "A high-energy dance track with spacey effects and powerful drops."
+  }
+]
