@@ -1,37 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎵 Next Music App
 
-## Getting Started
+A landing site for an online music school, built with Next.js to practise animated, component-driven interfaces.
 
-First, run the development server:
+## 🚀 Project Status
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+A front-end practice project with sample content. There is no backend yet.
+
+| Area | State |
+| --- | --- |
+| Home page with animated sections | ✅ Built |
+| Course catalogue from local JSON | ✅ Built |
+| Contact page | 🛠️ Form layout only, it does not send |
+| Real course content | 🛠️ Placeholder data for now |
+
+## 🧱 Architecture Overview
+
+```text
+Next.js App Router
+   ↓
+Pages: /  ·  /cources  ·  /contact
+   ↓
+React components with Motion and tsParticles effects
+   ↓
+Local JSON data (src/app/data)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔹 Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Hero with spotlight effect
+- Featured cards, sticky-scroll highlights and a moving testimonial strip
+- Webinar hover cards
+- Navigation menu with a courses dropdown
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
 
-## Learn More
+```text
+src/app/
+├── components/    # Page sections
+│   └── ui/        # Animated UI pieces
+├── cources/       # Course catalogue
+├── contact/       # Contact page
+├── data/          # Sample JSON
+└── lib/           # Helpers
+```
 
-To learn more about Next.js, take a look at the following resources:
+## ⚙️ Getting Started
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+git clone https://github.com/hussamishtiaq/Next-Music-app.git
+cd Next-Music-app
+npm install
+npm run dev        # http://localhost:3000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🔮 Planned Features
 
-## Deploy on Vercel
+- Real course, webinar and testimonial content
+- Working contact form
+- Course detail pages
+- Page title and description
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Next-Music-app
+Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · Motion · tsParticles
+
+## 👨‍💻 Author
+
+**Hussam Ishtiaq** · [GitHub](https://github.com/hussamishtiaq)
+
+## ⭐ Goal
+
+To learn animation and layout in Next.js.
